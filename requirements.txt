@@ -1,0 +1,6 @@
+torch>=2.3
+transformers>=4.51,<5
+datasets>=2.19
+huggingface_hub>=0.23
+PyYAML>=6.0
+pytest>=8.0
